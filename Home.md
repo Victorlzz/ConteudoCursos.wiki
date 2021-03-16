@@ -1,7 +1,25 @@
 Aula - HTML Avançado
 
 
-Para acessar elementos inventados utilizar "data-num", e para acessar "lista.dataSet.num"... Ele não pega como número, pega como String, precisa utilizar o parseInt();
+Para acessar elementos inventados utilizar "data-num", e para acessar utilizar o elemento.dataSet ex"lista.dataSet.num"... Ele não pega como número, pega como String, precisa utilizar o parseInt();
+
+Vídeo
+Pode controlar o tamanho do vídeo utilizando width e height no html, alterando um o outro se adapta, caso tenha tamanhos não compatíveis fica uma faixa branca;
+Alguns comandos de controle no html:
+preload - metadate (quando a página estiver totalmente carregada ele traz somente os metadados, none (só carregas dado do vídeo após o play) e auto(carrega o vídeo todos após o carregamento da página)
+
+Autoplay - inicia o vídeo assim que a página carregar, em alguns carregadores so funciona com o vídeo mutado.
+muted - o som inicia sem som;
+poster - seleciona a imagem para ser a thumb do vídeo;
+loop - inicia automaticamente após o término;
+controls - por padrão ficam escondidos, após declarado os comandos aparecem (play, som, tempo, etc)
+
+video.currentTime
+video.pause
+video.playbackRate
+
+
+
 
 
 
