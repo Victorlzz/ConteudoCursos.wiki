@@ -14,6 +14,10 @@ poster - seleciona a imagem para ser a thumb do vídeo;
 loop - inicia automaticamente após o término;
 controls - por padrão ficam escondidos, após declarado os comandos aparecem (play, som, tempo, etc)
 
+iframe - coloca um vídeo na página, normalmente usado para video de plataformas como youtube, vimeo, etc.. No  youtube tem compartilhar ended <>;
+
+
+
 video.currentTime
 video.pause
 video.playbackRate
