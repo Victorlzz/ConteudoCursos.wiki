@@ -14,13 +14,25 @@ poster - seleciona a imagem para ser a thumb do vídeo;
 loop - inicia automaticamente após o término;
 controls - por padrão ficam escondidos, após declarado os comandos aparecem (play, som, tempo, etc)
 
-iframe - coloca um vídeo na página, normalmente usado para video de plataformas como youtube, vimeo, etc.. No  youtube tem compartilhar ended <>;
-
-
 
 video.currentTime
 video.pause
 video.playbackRate
+
+
+iframe - coloca um vídeo na página, normalmente usado para video de plataformas como youtube, vimeo, etc.. No  youtube tem compartilhar ended <>;
+
+_______________________________________
+Audio 
+
+usar a tag <audio src="" type"audio/ogg"
+pode ser que o navegador do usuario nao reconheça o OGG então podemos passar o audio com outro source e type="audio/mpeg", ele não abre os dois, ele tenta um ou outro.
+
+podemos incluir todos métodos e propriedades do áudio assim como o vídeo.
+
+
+
+
 
 
 
