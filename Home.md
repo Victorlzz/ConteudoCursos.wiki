@@ -76,13 +76,21 @@ document.querySelectorAll("[titulo]") - pega todos da categoria
 # PSEUDOCLASSES
 input:focus{} - Só leva um : o seletor levaa ::
 aaaaa:first-child{da o elemento para o primeiro filho}
-aaaa:nth-child(2) - o segundo item fica em foco;
+aaaa:nth-child(2) - o segundo item fica em foco;...(2n) -> pega os divisiveis por 2 no caso os pares
 aaaa:nth-last-child(2) - o segundo item de trás pra frente fica em foco;
 
 
+para pegar o par ou impar (even) (odd);
 
 
+# Calc CSS
+Tipo funções em CSS
+width: calc(100% - 300px);
 
+# Transformações
+Coisas que podemos modifica na tela
+transform: rotate (45deg)
+scale: (2)
 
 
 
