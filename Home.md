@@ -61,8 +61,15 @@ header ~p{} (vai pegar todos os P que vem depis do Header);
 
 Pegar o atributo como seletor -
 [width]{}
+[width"500"]{} ( vai pegar só o width que é igual 500);
 
+title^="t"{} (pega todos os títulos que começam com a letra T)
 
+title$="1"{} (pega todos os títulos que terminam com 1)
+
+title*="tu"{} (pega todos que contenham este atributo);
+
+document.querySelector
 
 
 
