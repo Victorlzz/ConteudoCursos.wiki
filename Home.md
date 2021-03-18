@@ -92,6 +92,18 @@ Coisas que podemos modifica na tela
 transform: rotate (45deg)
 scale: (2)
 
+# Compatibilidade de navegadores
+caniuse.com
+whatcssprefixes
+
+# Variáveis no CSS
+ :root{
+     -- var-color:aqua
+}
+.p2{
+color: var(--var-color)
+}
+
 
 
 
