@@ -35,12 +35,34 @@ podemos incluir todos métodos e propriedades do áudio assim como o vídeo.
 CSS
 
 Pseudoelementos -  usamos ::
+
 Exemplos: p::first-line (altera apenas a primeira linha)
 first-line
 first-letter
 li::before (edita o que vem antes da lista);
 li::after (edita o que vem deois da lista);
 p::selection (muda o texto que estiver selecionado);
+
+
+SELETORES
+São maneiras de selecioanr algum elemento, class, id, e a tag. 
+
+* - seleciona todos os elementos da página;
+
+div, header{} (os 2 tem a mesma definição);
+
+div p{} (vai pegar todos os P dentro da Div);
+
+#head > p {}(vai pegar só os que o Head é diretamente pai do P);
+
+#head + p{} (vai pegar o elemento logo após o  id head);
+
+header ~p{} (vai pegar todos os P que vem depis do Header);
+
+Pegar o atributo como seletor -
+[width]{}
+
+
 
 
 
