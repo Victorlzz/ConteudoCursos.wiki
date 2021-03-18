@@ -32,6 +32,16 @@ podemos incluir todos métodos e propriedades do áudio assim como o vídeo.
 
 
 
+CSS
+
+Pseudoelementos -  usamos ::
+Exemplos: p::first-line (altera apenas a primeira linha)
+first-line
+first-letter
+li::before (edita o que vem antes da lista);
+li::after (edita o que vem deois da lista);
+p::selection (muda o texto que estiver selecionado);
+
 
 
 
