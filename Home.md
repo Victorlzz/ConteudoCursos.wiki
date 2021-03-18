@@ -47,7 +47,7 @@ p::selection (muda o texto que estiver selecionado);
 SELETORES
 São maneiras de selecioanr algum elemento, class, id, e a tag. 
 
-* - seleciona todos os elementos da página;
+O * - seleciona todos os elementos da página;
 
 div, header{} (os 2 tem a mesma definição);
 
