@@ -69,7 +69,16 @@ title$="1"{} (pega todos os títulos que terminam com 1)
 
 title*="tu"{} (pega todos que contenham este atributo);
 
-document.querySelector
+document.querySelector("[titulo]") - pega os elementos e traz pro JS, pode ser classe, pode ser ID e pode ser todos os seletores.
+
+document.querySelectorAll("[titulo]") - pega todos da categoria
+
+# PSEUDOCLASSES
+input:focus{} - Só leva um : o seletor levaa ::
+aaaaa:first-child{da o elemento para o primeiro filho}
+aaaa:nth-child(2) - o segundo item fica em foco;
+aaaa:nth-last-child(2) - o segundo item de trás pra frente fica em foco;
+
 
 
 
