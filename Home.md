@@ -105,5 +105,10 @@ color: var(--var-color)
 }
 
 
+# Flex-box
+Ao aplicar flex-direction: row (ele preenche uma coluna, ou todas as linhas)
+flex-direction: column (preencher todas as colunas de uma linha), por padrão ele preenche o espaço necessário.
+- Mudando uma classe filho é possível forçar o tamanho e a altura do flex-box.
+
 
 
