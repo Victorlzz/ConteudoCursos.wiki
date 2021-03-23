@@ -109,6 +109,23 @@ color: var(--var-color)
 Ao aplicar flex-direction: row (ele preenche uma coluna, ou todas as linhas)
 flex-direction: column (preencher todas as colunas de uma linha), por padrão ele preenche o espaço necessário.
 - Mudando uma classe filho é possível forçar o tamanho e a altura do flex-box.
+## justify-content: flex-start(default), flex-end, center, space-around, space-between.
+## align-items: flex-start, flex-end, center, baseline, stretch(default)
+## flex-direction: row (default), row-reverse, column, column-reverse.
+## order: -1,0, 1,2,3
+## align-self: flex-start, flex-end, center, baseline, stretch
+## flex-wrap: nowrap(default), wrap, wrap-reverse,
+## flex-flow: flex-direction flex-wrap;
+## align-content: flex-start, flex-end, center, baseline, stretch(default)
+## flexboxfroggy.com - finalizado
+
+# GRID# 
+
+grid-template-row:
+grid-template-column:
+grid-template: linhas / colunas;
+
+Podemos usar a unidade de medidad FR (Fração)
 
 
 
