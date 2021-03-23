@@ -138,6 +138,20 @@ align-items: (alinha estes itens na vertical);
 justify-content: (alinha o elemento no espaço da grid, na horizontal);
 align-content:(alinha o elemento no espaço da grid, na vertical);
 
+### grid-template-area: "a1 a1 a1"
+                    "a2 a2 a2"
+                     "a3 a3 a3"
+.item1 {
+
+     grid-area: a1;
+}
+.item2 {
+     grid-area: a2;
+}
+.item3 {
+     grid-area: a3;
+}
+####
 
 
 
