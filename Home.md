@@ -153,5 +153,10 @@ align-content:(alinha o elemento no espaço da grid, na vertical);
 }
 ####
 
+# JS AVANÇADO
+###"use strict"### obriga a qualquer variável ser declarada, evitando ex: x=7
+
+
+
 
 
